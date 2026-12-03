@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { LIP_FILLER_FAQS, SITE_CONFIG } from '@/data/siteContent';
 import FaqAccordion from '@/components/FaqAccordion';
 import ScrollReveal from '@/components/ScrollReveal';
+import SplitHoverText from '@/components/SplitHoverText';
 
 export const metadata: Metadata = {
   title: 'Lip Fillers in Chelmsford | Stacey M Aesthetics',
@@ -131,7 +132,7 @@ export default function LipFillersPage() {
             Message us to ask a question or arrange a consultation in Chelmsford.
           </p>
           <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--primary">
-            {SITE_CONFIG.headerCta.label}
+            <SplitHoverText text={SITE_CONFIG.headerCta.label} />
           </Link>
         </ScrollReveal>
       </section>

@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { SITE_CONFIG } from '@/data/siteContent';
+import SplitHoverText from './SplitHoverText';
 
 export default function FloatingActions() {
   const [showTop, setShowTop] = useState(false);
@@ -20,7 +21,7 @@ export default function FloatingActions() {
     <div className="lac-floating-actions">
       <div className="lac-floating-row">
         <Link href={SITE_CONFIG.messageCta.href} className="lac-floating-pill">
-          Need Help? <strong>Message us</strong>
+          Need Help? <strong><SplitHoverText text="Message us" /></strong>
         </Link>
         <Link
           href={SITE_CONFIG.messageCta.href}

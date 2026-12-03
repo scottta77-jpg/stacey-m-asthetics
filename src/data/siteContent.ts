@@ -63,7 +63,11 @@ export interface TreatmentCardItem {
   body: string;
   linkLabel: string;
   href: string;
-  iconSrc: string;
+  bgImageSrc: string;
+  bgImageWidth: number;
+  bgImageHeight: number;
+  bgObjectPosition: string;
+  bgAlt: string;
 }
 
 export const TREATMENT_CARDS: TreatmentCardItem[] = [
@@ -72,21 +76,33 @@ export const TREATMENT_CARDS: TreatmentCardItem[] = [
     body: 'Discuss subtle changes to lip shape, definition or volume, with a plan that suits your features.',
     linkLabel: 'Explore lip fillers',
     href: '/treatments/lip-fillers/',
-    iconSrc: '/images/icon-lip-fillers.svg',
+    bgImageSrc: '/images/card-lip-fillers.jpg',
+    bgImageWidth: 1000,
+    bgImageHeight: 1500,
+    bgObjectPosition: 'center 32%',
+    bgAlt: 'Lip fillers consultation at Stacey M Aesthetics',
   },
   {
     title: 'Facial Fillers',
     body: 'Talk through options for chin and jawline definition or smile lines.',
     linkLabel: 'Explore facial fillers',
     href: '/treatments/facial-fillers/',
-    iconSrc: '/images/icon-facial-fillers.svg',
+    bgImageSrc: '/images/card-facial-fillers.jpg',
+    bgImageWidth: 1000,
+    bgImageHeight: 1493,
+    bgObjectPosition: 'center 46%',
+    bgAlt: 'Facial fillers assessment at Stacey M Aesthetics',
   },
   {
     title: 'Lines & Wrinkles Consultation',
     body: 'Talk to Stacey about the lines that concern you and ask questions about your options.',
     linkLabel: 'About the consultation',
     href: '/contact/#lines-and-wrinkles',
-    iconSrc: '/images/icon-lines-consultation.svg',
+    bgImageSrc: '/images/card-lines-wrinkles.jpg',
+    bgImageWidth: 1000,
+    bgImageHeight: 1250,
+    bgObjectPosition: 'center 34%',
+    bgAlt: 'Lines and wrinkles consultation at Stacey M Aesthetics',
   },
 ];
 

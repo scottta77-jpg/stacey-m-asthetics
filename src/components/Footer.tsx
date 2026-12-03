@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { FOOTER_NAV, SITE_CONFIG } from '@/data/siteContent';
+import SplitHoverText from './SplitHoverText';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -60,6 +61,19 @@ export default function Footer() {
         </div>
 
         <div className="lac-footer__right">
+          <Link
+            href="/"
+            className="lac-footer__logo"
+            aria-label={SITE_CONFIG.brandName}
+          >
+            <img
+              src="/images/logo-dark.svg"
+              alt={SITE_CONFIG.brandName}
+              width={220}
+              height={54}
+            />
+          </Link>
+
           <ul className="lac-footer__info-list">
             <li className="lac-footer__info-item">
               <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true">
@@ -86,20 +100,32 @@ export default function Footer() {
           <ul className="lac-footer__nav-inline" aria-label="Footer navigation">
             {FOOTER_NAV.map((link) => (
               <li key={link.href}>
-                <Link href={link.href}>{link.label}</Link>
+                <Link href={link.href}>
+                  <SplitHoverText text={link.label} />
+                </Link>
               </li>
             ))}
           </ul>
 
           <Link href={SITE_CONFIG.headerCta.href} className="lac-footer__cta">
-            {SITE_CONFIG.headerCta.label}
+            <SplitHoverText text={SITE_CONFIG.headerCta.label} />
           </Link>
         </div>
       </div>
 
       {/* Row 3: Copyright bar */}
       <div className="lac-footer__bottom">
-        <p>© {currentYear} {SITE_CONFIG.brandName} | All Rights Reserved</p>
+        <p>
+          © {currentYear} {SITE_CONFIG.brandName} | All Rights Reserved |{' '}
+          <a
+            href="https://cornerstonedg.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="lac-footer__credit"
+          >
+            <SplitHoverText text="Built by Cornerstone Digital" />
+          </a>
+        </p>
       </div>
     </footer>
   );

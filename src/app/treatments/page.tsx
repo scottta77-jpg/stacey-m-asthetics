@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { SITE_CONFIG } from '@/data/siteContent';
 import TreatmentCards from '@/components/TreatmentCards';
 import ScrollReveal from '@/components/ScrollReveal';
+import SplitHoverText from '@/components/SplitHoverText';
 
 export const metadata: Metadata = {
   title: 'Aesthetic Treatments in Chelmsford | Stacey M Aesthetics',
@@ -59,7 +60,7 @@ export default function TreatmentsPage() {
             Tell Stacey what you’re looking for. She’ll talk through your goals and help you understand the next steps.
           </p>
           <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--primary">
-            {SITE_CONFIG.headerCta.label}
+            <SplitHoverText text={SITE_CONFIG.headerCta.label} />
           </Link>
         </ScrollReveal>
       </section>

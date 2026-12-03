@@ -8,6 +8,7 @@ import {
 } from '@/data/siteContent';
 import FaqAccordion from '@/components/FaqAccordion';
 import ScrollReveal from '@/components/ScrollReveal';
+import SplitHoverText from '@/components/SplitHoverText';
 
 export const metadata: Metadata = {
   title: 'Facial Fillers in Chelmsford | Stacey M Aesthetics',
@@ -137,7 +138,7 @@ export default function FacialFillersPage() {
             Get in touch to talk through your goals and arrange a consultation in Chelmsford.
           </p>
           <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--primary">
-            {SITE_CONFIG.headerCta.label}
+            <SplitHoverText text={SITE_CONFIG.headerCta.label} />
           </Link>
         </ScrollReveal>
       </section>

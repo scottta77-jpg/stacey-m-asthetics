@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { SITE_CONFIG } from '@/data/siteContent';
+import SplitHoverText from './SplitHoverText';
 
 interface ContactSplitSectionProps {
   id?: string;
@@ -52,7 +53,7 @@ export default function ContactSplitSection({
                 className="lac-btn lac-btn--primary"
                 style={{ width: '100%' }}
               >
-                Message Us Directly
+                <SplitHoverText text="Message Us Directly" />
               </a>
             </div>
           ) : (
@@ -105,7 +106,7 @@ export default function ContactSplitSection({
               </div>
 
               <button type="submit" className="lac-form__submit">
-                Message Us
+                <SplitHoverText text="Message Us" />
               </button>
             </form>
           )}

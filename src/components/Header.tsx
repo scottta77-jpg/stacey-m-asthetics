@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { HEADER_NAV, SITE_CONFIG } from '@/data/siteContent';
+import SplitHoverText from './SplitHoverText';
 
 export default function Header() {
   const pathname = usePathname() || '/';
@@ -48,10 +49,10 @@ export default function Header() {
         <div className="lac-header__inner">
           <Link href="/" className="lac-header__logo" aria-label={SITE_CONFIG.brandName}>
             <img
-              src="/images/logo-light.svg"
+              src="/images/stacey-m-aesthetics-logo.png"
               alt={SITE_CONFIG.brandName}
-              width={225}
-              height={55}
+              width={323}
+              height={92}
             />
           </Link>
 
@@ -65,7 +66,7 @@ export default function Header() {
                       href={item.href}
                       className={`lac-nav__link${active ? ' is-active' : ''}`}
                     >
-                      <span>{item.label}</span>
+                      <SplitHoverText text={item.label} />
                       {item.children && (
                         <svg
                           className="lac-nav__chevron"
@@ -92,7 +93,7 @@ export default function Header() {
                                 pathname === sub.href ? ' is-active' : ''
                               }`}
                             >
-                              {sub.label}
+                              <SplitHoverText text={sub.label} />
                             </Link>
                           </li>
                         ))}
@@ -104,7 +105,7 @@ export default function Header() {
             </ul>
 
             <Link href={SITE_CONFIG.headerCta.href} className="lac-header__cta">
-              {SITE_CONFIG.headerCta.label}
+              <SplitHoverText text={SITE_CONFIG.headerCta.label} />
             </Link>
           </nav>
 
@@ -152,10 +153,10 @@ export default function Header() {
             onClick={() => setDrawerOpen(false)}
           >
             <img
-              src="/images/logo-light.svg"
+              src="/images/stacey-m-aesthetics-logo.png"
               alt={SITE_CONFIG.brandName}
-              width={168}
-              height={41}
+              width={200}
+              height={57}
             />
           </Link>
           <button
@@ -190,7 +191,7 @@ export default function Header() {
                 }`}
                 onClick={() => setDrawerOpen(false)}
               >
-                {item.label}
+                <SplitHoverText text={item.label} />
               </Link>
               {item.children && (
                 <ul className="lac-drawer__sublist">
@@ -219,7 +220,7 @@ export default function Header() {
             className="lac-drawer__cta"
             onClick={() => setDrawerOpen(false)}
           >
-            {SITE_CONFIG.headerCta.label}
+            <SplitHoverText text={SITE_CONFIG.headerCta.label} />
           </Link>
         </div>
       </aside>

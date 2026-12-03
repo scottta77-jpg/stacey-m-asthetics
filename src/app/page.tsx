@@ -11,6 +11,7 @@ import TreatmentCards from '@/components/TreatmentCards';
 import FaqAccordion from '@/components/FaqAccordion';
 import ScrollReveal from '@/components/ScrollReveal';
 import ContactSplitSection from '@/components/ContactSplitSection';
+import SplitHoverText from '@/components/SplitHoverText';
 
 export const metadata: Metadata = {
   title: 'Stacey M Aesthetics | Aesthetics in Chelmsford',
@@ -35,27 +36,42 @@ export default function HomePage() {
       <section className="lac-hero">
         <div className="lac-hero__bg">
           <img
-            src="/images/hero-banner.jpg"
+            src="/images/hero-stacey.jpg"
             alt="Stacey-Marie Ellis, aesthetics practitioner at Stacey M Aesthetics"
-            width={1920}
-            height={1080}
+            width={2400}
+            height={1340}
           />
         </div>
         <div className="lac-hero__overlay" aria-hidden="true" />
 
         <div className="lac-hero__inner">
           <div className="lac-hero__content">
-            <span className="lac-hero__eyebrow">Chelmsford, Essex</span>
+            <span className="lac-hero__eyebrow">
+              <svg
+                className="lac-hero__eyebrow-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.9"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+              <span>9+ Years Experience</span>
+            </span>
             <h1 className="lac-hero__title">Personalised aesthetics in Chelmsford</h1>
             <p className="lac-hero__body">
               Meet Stacey-Marie Ellis, the practitioner behind Stacey M Aesthetics. Explore lip and facial fillers and talk through your options in a relaxed, personalised consultation.
             </p>
             <div className="lac-hero__actions">
               <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--hero-solid">
-                {SITE_CONFIG.headerCta.label}
+                <SplitHoverText text={SITE_CONFIG.headerCta.label} />
               </Link>
               <Link href={SITE_CONFIG.secondaryCta.href} className="lac-btn lac-btn--hero-outline">
-                {SITE_CONFIG.secondaryCta.label}
+                <SplitHoverText text={SITE_CONFIG.secondaryCta.label} />
               </Link>
             </div>
           </div>
@@ -103,12 +119,12 @@ export default function HomePage() {
         <div className="lac-container">
           <div className="lac-split">
             <ScrollReveal direction="left" className="lac-split__media">
-              <div className="lac-media-card lac-media-card--landscape">
+              <div className="lac-media-card lac-media-card--portrait">
                 <img
-                  src="/images/clinic-reception.jpg"
-                  alt="Welcoming interior at the clinic used by Stacey M Aesthetics"
-                  width={1600}
-                  height={899}
+                  src="/images/about-stacey.jpg"
+                  alt="Stacey-Marie Ellis, aesthetics practitioner"
+                  width={1122}
+                  height={1402}
                 />
               </div>
             </ScrollReveal>
@@ -123,7 +139,7 @@ export default function HomePage() {
                 I’m Stacey, the practitioner behind Stacey M Aesthetics. I take the time to understand what brings you in, talk through what might suit you and make sure you feel comfortable asking questions.
               </p>
               <Link href="/meet-stacey/" className="lac-text-link">
-                <span>More about Stacey</span>
+                <SplitHoverText text="More about Stacey" />
                 <span aria-hidden="true">→</span>
               </Link>
             </ScrollReveal>
@@ -185,7 +201,7 @@ export default function HomePage() {
                 Stacey sees clients by appointment in Chelmsford. Message us to ask about availability and confirm your appointment details.
               </p>
               <Link href={SITE_CONFIG.messageCta.href} className="lac-btn lac-btn--primary">
-                {SITE_CONFIG.messageCta.label}
+                <SplitHoverText text={SITE_CONFIG.messageCta.label} />
               </Link>
             </ScrollReveal>
           </div>

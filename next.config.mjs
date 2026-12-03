@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  devIndicators: false,
   trailingSlash: true,
   images: {
     unoptimized: true,
@@ -16,7 +17,7 @@ const nextConfig = {
         ],
       },
       {
-        source: '/:file(favicon.svg|apple-touch-icon.png)',
+        source: '/:file(favicon\\.ico|favicon-16x16\\.png|favicon-32x32\\.png|favicon-48x48\\.png|apple-touch-icon\\.png|android-chrome-192x192\\.png|android-chrome-512x512\\.png|site\\.webmanifest)',
         headers: [
           {
             key: 'Cache-Control',

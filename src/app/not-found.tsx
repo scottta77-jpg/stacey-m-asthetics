@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import SplitHoverText from '@/components/SplitHoverText';
 
 export const metadata: Metadata = {
   title: 'Page not found | Stacey M Aesthetics',
@@ -27,10 +28,10 @@ export default function NotFound() {
           </p>
           <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/" className="lac-btn lac-btn--primary">
-              Back to home
+              <SplitHoverText text="Back to home" />
             </Link>
             <Link href="/treatments/" className="lac-btn lac-btn--outline-dark">
-              Explore treatments
+              <SplitHoverText text="Explore treatments" />
             </Link>
           </div>
         </div>

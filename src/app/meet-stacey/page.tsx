@@ -3,6 +3,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_CONFIG } from '@/data/siteContent';
 import ScrollReveal from '@/components/ScrollReveal';
+import SplitHoverText from '@/components/SplitHoverText';
 
 export const metadata: Metadata = {
   title: 'Meet Stacey-Marie Ellis | Stacey M Aesthetics',
@@ -42,10 +43,10 @@ export default function MeetStaceyPage() {
             <ScrollReveal direction="left" className="lac-split__media">
               <div className="lac-media-card lac-media-card--portrait">
                 <img
-                  src="/images/stacey-portrait.jpg"
+                  src="/images/about-stacey.jpg"
                   alt="Stacey-Marie Ellis, aesthetics practitioner"
-                  width={516}
-                  height={926}
+                  width={1122}
+                  height={1402}
                 />
               </div>
             </ScrollReveal>
@@ -95,7 +96,7 @@ export default function MeetStaceyPage() {
                 I see clients by appointment in Chelmsford. If it’s your first time or you’re unsure where to start, send me a message and we can talk it through.
               </p>
               <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--primary">
-                {SITE_CONFIG.headerCta.label}
+                <SplitHoverText text={SITE_CONFIG.headerCta.label} />
               </Link>
             </ScrollReveal>
           </div>
