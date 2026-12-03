@@ -2,22 +2,23 @@ export const SITE_CONFIG = {
   brandName: 'Stacey M Aesthetics',
   practitionerFullName: 'Stacey-Marie Ellis',
   location: 'Chelmsford, Essex',
-  facebookUrl: 'https://www.facebook.com/profile.php?id=61595544239016',
+  directMessageUrl: 'https://www.facebook.com/profile.php?id=61595544239016',
   siteUrl: 'https://preview.staceymaesthetics.co.uk',
   headerCta: {
-    label: 'Request a consultation',
+    label: 'Contact Us',
+    href: '/contact/#request',
+  },
+  messageCta: {
+    label: 'Message Us',
     href: '/contact/#request',
   },
   secondaryCta: {
-    label: 'Explore treatments',
+    label: 'Explore Treatments',
     href: '/treatments/',
   },
-  externalEnquiryCta: {
-    label: 'Message Stacey on Facebook',
-    href: 'https://www.facebook.com/profile.php?id=61595544239016',
-  },
   footer: {
-    location: 'Chelmsford, Essex',
+    location: 'Art Skin Clinic, Chelmsford',
+    mapQuery: 'Art+Skin+Clinic,+Roxwell+Road,+Writtle,+Chelmsford,+CM1+3RU',
     description:
       'Personalised aesthetics and consultations with Stacey-Marie Ellis in Chelmsford.',
   },
@@ -45,7 +46,7 @@ export const HEADER_NAV: NavItem[] = [
     ],
   },
   { label: 'Meet Stacey', href: '/meet-stacey/' },
-  { label: 'Contact', href: '/contact/' },
+  { label: 'Contact Us', href: '/contact/' },
 ];
 
 export const FOOTER_NAV = [
@@ -54,7 +55,7 @@ export const FOOTER_NAV = [
   { label: 'Lip Fillers', href: '/treatments/lip-fillers/' },
   { label: 'Facial Fillers', href: '/treatments/facial-fillers/' },
   { label: 'Meet Stacey', href: '/meet-stacey/' },
-  { label: 'Contact', href: '/contact/' },
+  { label: 'Contact Us', href: '/contact/' },
 ];
 
 export interface TreatmentCardItem {
@@ -127,7 +128,7 @@ export const HOME_FAQS: FaqItem[] = [
   {
     question: 'Can I ask a question before booking?',
     answer:
-      'Of course. Send Stacey a message if you’d like to talk something through or are unsure where to start.',
+      'Of course. Send us a message if you’d like to talk something through or are unsure where to start.',
   },
   {
     question: 'Where are appointments held?',
@@ -177,4 +178,3 @@ export const FACIAL_FILLER_FAQS: FaqItem[] = [
       'Stacey will explain the next steps after discussing suitability and your preferences. You can take time to decide.',
   },
 ];
-

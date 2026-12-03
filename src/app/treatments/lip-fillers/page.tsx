@@ -123,6 +123,13 @@ export default function LipFillersPage() {
 
       <section className="lac-cta-banner">
         <ScrollReveal direction="up" className="lac-cta-banner__inner">
+          <h2 className="lac-cta-banner__title">Interested in lip fillers?</h2>
+          <div className="lac-divider">
+            <span className="lac-divider__line" />
+          </div>
+          <p className="lac-cta-banner__body">
+            Message us to ask a question or arrange a consultation in Chelmsford.
+          </p>
           <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--primary">
             {SITE_CONFIG.headerCta.label}
           </Link>

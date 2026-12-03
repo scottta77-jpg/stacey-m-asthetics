@@ -98,7 +98,7 @@ export default function RootLayout({
         name: 'Essex',
       },
     },
-    sameAs: [SITE_CONFIG.facebookUrl],
+    sameAs: [SITE_CONFIG.directMessageUrl],
   };
 
   return (

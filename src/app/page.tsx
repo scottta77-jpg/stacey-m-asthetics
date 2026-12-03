@@ -10,18 +10,19 @@ import {
 import TreatmentCards from '@/components/TreatmentCards';
 import FaqAccordion from '@/components/FaqAccordion';
 import ScrollReveal from '@/components/ScrollReveal';
+import ContactSplitSection from '@/components/ContactSplitSection';
 
 export const metadata: Metadata = {
   title: 'Stacey M Aesthetics | Aesthetics in Chelmsford',
   description:
-    'Meet Stacey-Marie Ellis in Chelmsford. Explore lip and facial fillers and request a personalised aesthetics consultation.',
+    'Meet Stacey-Marie Ellis in Chelmsford. Explore lip and facial fillers and arrange a personalised aesthetics consultation.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'Stacey M Aesthetics | Aesthetics in Chelmsford',
     description:
-      'Meet Stacey-Marie Ellis in Chelmsford. Explore lip and facial fillers and request a personalised aesthetics consultation.',
+      'Meet Stacey-Marie Ellis in Chelmsford. Explore lip and facial fillers and arrange a personalised aesthetics consultation.',
     url: '/',
     images: ['/images/og-preview.jpg'],
   },
@@ -30,51 +31,38 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
-      {/* 1. Static Editorial Hero Flow (Replaces four-slide hero with single practitioner portrait & 2 actions) */}
+      {/* 1. Full-Container Above-the-Fold Hero (100% viewport container before scroll) */}
       <section className="lac-hero">
-        <div className="lac-hero__bg" aria-hidden="true">
+        <div className="lac-hero__bg">
           <img
-            src="/images/clinic-treatment-room.jpg"
-            alt=""
-            width={1600}
-            height={899}
+            src="/images/hero-banner.jpg"
+            alt="Stacey-Marie Ellis, aesthetics practitioner at Stacey M Aesthetics"
+            width={1920}
+            height={1080}
           />
         </div>
         <div className="lac-hero__overlay" aria-hidden="true" />
 
         <div className="lac-hero__inner">
-          <div>
+          <div className="lac-hero__content">
             <span className="lac-hero__eyebrow">Chelmsford, Essex</span>
             <h1 className="lac-hero__title">Personalised aesthetics in Chelmsford</h1>
             <p className="lac-hero__body">
               Meet Stacey-Marie Ellis, the practitioner behind Stacey M Aesthetics. Explore lip and facial fillers and talk through your options in a relaxed, personalised consultation.
             </p>
             <div className="lac-hero__actions">
-              <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--gold">
+              <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--hero-solid">
                 {SITE_CONFIG.headerCta.label}
               </Link>
-              <Link href={SITE_CONFIG.secondaryCta.href} className="lac-btn lac-btn--outline-light">
+              <Link href={SITE_CONFIG.secondaryCta.href} className="lac-btn lac-btn--hero-outline">
                 {SITE_CONFIG.secondaryCta.label}
               </Link>
-            </div>
-          </div>
-
-          <div className="lac-hero__portrait-wrap">
-            <div className="lac-hero__portrait-frame">
-              <div className="lac-hero__portrait-inner">
-                <img
-                  src="/images/stacey-portrait.jpg"
-                  alt="Stacey-Marie Ellis, aesthetics practitioner"
-                  width={516}
-                  height={926}
-                />
-              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 2. Three-Statement Trust Strip (Replaces four-item dermatologist strip) */}
+      {/* 2. Three-Statement Trust Strip (#DDB09B exact template bar) */}
       <section className="lac-trust-strip" aria-label="Consultation principles">
         <div className="lac-trust-strip__inner">
           {HOME_TRUST_STRIP.map((statement) => (
@@ -98,7 +86,7 @@ export default function HomePage() {
         <div className="lac-container">
           <ScrollReveal direction="up">
             <div className="lac-section-header">
-              <span className="lac-eyebrow">Treatments &amp; Consultations</span>
+              <span className="lac-eyebrow">Treatments</span>
               <h2 className="lac-section-title">Explore your options</h2>
               <div className="lac-divider">
                 <span className="lac-divider__line" />
@@ -110,7 +98,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Meet Stacey (Uses upper-middle homepage editorial slot in place of unverified reviews) */}
+      {/* 4. Meet Stacey */}
       <section className="lac-section lac-section--oat">
         <div className="lac-container">
           <div className="lac-split">
@@ -170,17 +158,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Your appointment in Chelmsford */}
+      {/* 6. Your appointment in Chelmsford (#F4E5DE template blush section) */}
       <section className="lac-section lac-section--blush">
         <div className="lac-container">
           <div className="lac-split lac-split--reverse">
             <ScrollReveal direction="right" className="lac-split__media">
               <div className="lac-media-card lac-media-card--landscape">
                 <img
-                  src="/images/clinic-treatment-room.jpg"
-                  alt="Treatment room used by Stacey M Aesthetics"
-                  width={1600}
-                  height={899}
+                  src="/images/clinic-suite-hallway.jpg"
+                  alt="Clinic suite hallway in Chelmsford"
+                  width={1291}
+                  height={726}
                 />
               </div>
             </ScrollReveal>
@@ -194,10 +182,10 @@ export default function HomePage() {
                 <span className="lac-divider__line" />
               </div>
               <p style={{ marginBottom: '26px' }}>
-                Stacey sees clients by appointment in Chelmsford. Message her to ask about availability and confirm where to go.
+                Stacey sees clients by appointment in Chelmsford. Message us to ask about availability and confirm your appointment details.
               </p>
-              <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--primary">
-                {SITE_CONFIG.headerCta.label}
+              <Link href={SITE_CONFIG.messageCta.href} className="lac-btn lac-btn--primary">
+                {SITE_CONFIG.messageCta.label}
               </Link>
             </ScrollReveal>
           </div>
@@ -223,22 +211,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. Final Consultation CTA Banner */}
-      <section className="lac-cta-banner">
-        <ScrollReveal direction="up" className="lac-cta-banner__inner">
-          <h2 className="lac-cta-banner__title">Ready to talk through your options?</h2>
-          <div className="lac-divider">
-            <span className="lac-divider__line" />
-          </div>
-          <p className="lac-cta-banner__body">
-            If you have something in mind or just want to ask a few questions, Stacey would be happy to hear from you.
-          </p>
-          <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--primary">
-            {SITE_CONFIG.headerCta.label}
-          </Link>
-        </ScrollReveal>
-      </section>
+      {/* 8. 50/50 Split Contact Us Section (Exact template post-20 04d7be9 section) */}
+      <ContactSplitSection
+        heading="Ready to talk through your options?"
+        subheading="If you have something in mind or just want to ask a few questions, send us a message and Stacey would be happy to hear from you."
+      />
     </>
   );
 }
-

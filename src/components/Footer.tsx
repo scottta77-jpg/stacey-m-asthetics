@@ -7,43 +7,26 @@ export default function Footer() {
 
   return (
     <footer className="lac-footer">
+      {/* Row 1: Follow Us strip (#F7F5F4 — exact reference template top footer row) */}
       <div className="lac-footer__top">
-        <div className="lac-footer__top-inner">
-          <p className="lac-footer__social-label">
-            Connect with Stacey for availability and consultation enquiries
-          </p>
+        <p className="lac-footer__top-title">Follow Us for more updates</p>
+        <div className="lac-footer__socials">
           <a
-            href={SITE_CONFIG.externalEnquiryCta.href}
+            href={SITE_CONFIG.directMessageUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="lac-footer__social-btn"
+            className="lac-footer__social-icon"
+            aria-label="Stacey M Aesthetics social profile"
           >
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true"
-            >
-              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+            <svg width="15" height="15" viewBox="0 0 320 512" fill="currentColor" aria-hidden="true">
+              <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" />
             </svg>
-            <span>{SITE_CONFIG.externalEnquiryCta.label}</span>
           </a>
-        </div>
-      </div>
-
-      <div className="lac-footer__main">
-        <div>
-          <Link href="/" className="lac-footer__logo" aria-label={SITE_CONFIG.brandName}>
-            <img
-              src="/images/logo-dark.svg"
-              alt={SITE_CONFIG.brandName}
-              width={210}
-              height={51}
-            />
-          </Link>
-          <p className="lac-footer__desc">{SITE_CONFIG.footer.description}</p>
-          <p className="lac-footer__loc">
+          <Link
+            href={SITE_CONFIG.messageCta.href}
+            className="lac-footer__social-icon"
+            aria-label="Message Us"
+          >
             <svg
               width="16"
               height="16"
@@ -55,39 +38,69 @@ export default function Footer() {
               strokeLinejoin="round"
               aria-hidden="true"
             >
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-              <circle cx="12" cy="10" r="3" />
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
             </svg>
-            <span>{SITE_CONFIG.footer.location}</span>
-          </p>
+          </Link>
+        </div>
+      </div>
+
+      {/* Row 2: Visit Us 2-Column Layout (#DFDAD4 — exact reference template middle row) */}
+      <div className="lac-footer__main">
+        <div>
+          <p className="lac-footer__visit-label">Visit Us</p>
+          <div className="lac-footer__map-wrap">
+            <iframe
+              title="Art Skin Clinic, Chelmsford location map"
+              src={`https://www.google.com/maps?q=${SITE_CONFIG.footer.mapQuery}&z=15&output=embed`}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
         </div>
 
-        <div>
-          <h2 className="lac-footer__heading">Explore</h2>
-          <ul className="lac-footer__links">
+        <div className="lac-footer__right">
+          <ul className="lac-footer__info-list">
+            <li className="lac-footer__info-item">
+              <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true">
+                <path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z" />
+              </svg>
+              <span>{SITE_CONFIG.footer.location}</span>
+            </li>
+            <li className="lac-footer__info-item">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+              <span>{SITE_CONFIG.footer.description}</span>
+            </li>
+          </ul>
+
+          <ul className="lac-footer__nav-inline" aria-label="Footer navigation">
             {FOOTER_NAV.map((link) => (
               <li key={link.href}>
                 <Link href={link.href}>{link.label}</Link>
               </li>
             ))}
           </ul>
-        </div>
 
-        <div>
-          <h2 className="lac-footer__heading">Consultations</h2>
-          <p className="lac-footer__desc">
-            Appointments in Chelmsford, Essex are by arrangement following a personalised consultation.
-          </p>
-          <Link href={SITE_CONFIG.headerCta.href} className="lac-btn lac-btn--primary">
+          <Link href={SITE_CONFIG.headerCta.href} className="lac-footer__cta">
             {SITE_CONFIG.headerCta.label}
           </Link>
         </div>
       </div>
 
+      {/* Row 3: Copyright bar */}
       <div className="lac-footer__bottom">
-        <p>© {currentYear} {SITE_CONFIG.brandName}</p>
+        <p>© {currentYear} {SITE_CONFIG.brandName} | All Rights Reserved</p>
       </div>
     </footer>
   );
 }
-
