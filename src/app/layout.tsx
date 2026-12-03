@@ -63,10 +63,11 @@ export const metadata: Metadata = {
     url: '/',
     images: [
       {
-        url: '/images/og-preview.jpg',
+        url: '/assets/og-preview.png',
         width: 1200,
         height: 630,
-        alt: 'Stacey M Aesthetics in Chelmsford, Essex',
+        type: 'image/png',
+        alt: 'Stacey M Aesthetics website preview',
       },
     ],
   },
@@ -75,7 +76,7 @@ export const metadata: Metadata = {
     title: 'Stacey M Aesthetics | Aesthetics in Chelmsford',
     description:
       'Meet Stacey-Marie Ellis in Chelmsford. Explore lip and facial fillers and request a personalised aesthetics consultation.',
-    images: ['/images/og-preview.jpg'],
+    images: ['/assets/og-preview.png'],
   },
   alternates: {
     canonical: '/',
@@ -95,7 +96,7 @@ export default function RootLayout({
       'Personalised aesthetics and consultations with Stacey-Marie Ellis in Chelmsford.',
     url: SITE_CONFIG.siteUrl,
     logo: `${SITE_CONFIG.siteUrl}/images/logo-dark.svg`,
-    image: `${SITE_CONFIG.siteUrl}/images/og-preview.jpg`,
+    image: `${SITE_CONFIG.siteUrl}/assets/og-preview.png`,
     areaServed: {
       '@type': 'City',
       name: 'Chelmsford',

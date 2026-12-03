@@ -3,7 +3,8 @@ export const SITE_CONFIG = {
   practitionerFullName: 'Stacey-Marie Ellis',
   location: 'Chelmsford, Essex',
   directMessageUrl: 'https://www.facebook.com/profile.php?id=61595544239016',
-  siteUrl: 'https://preview.staceymaesthetics.co.uk',
+  siteUrl:
+    process.env.NEXT_PUBLIC_SITE_URL || 'https://stacey-m-asthetics.vercel.app',
   headerCta: {
     label: 'Contact Us',
     href: '/contact/#request',

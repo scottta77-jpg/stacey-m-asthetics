@@ -18,7 +18,14 @@ export const metadata: Metadata = {
     description:
       'Interested in lip shape, definition or volume? Find out what to expect and request a lip filler consultation with Stacey.',
     url: '/treatments/lip-fillers/',
-    images: ['/images/og-preview.jpg'],
+    images: [
+      {
+        url: '/assets/og-preview.png',
+        width: 1200,
+        height: 630,
+        type: 'image/png',
+      },
+    ],
   },
 };
 

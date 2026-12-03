@@ -17,7 +17,14 @@ export const metadata: Metadata = {
     description:
       'Meet the Chelmsford practitioner behind Stacey M Aesthetics and learn about her approach to personalised consultations.',
     url: '/meet-stacey/',
-    images: ['/images/og-preview.jpg'],
+    images: [
+      {
+        url: '/assets/og-preview.png',
+        width: 1200,
+        height: 630,
+        type: 'image/png',
+      },
+    ],
   },
 };
 

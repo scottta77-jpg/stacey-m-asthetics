@@ -18,7 +18,14 @@ export const metadata: Metadata = {
     description:
       'Explore lip fillers, facial fillers and consultations for lines and wrinkles with Stacey in Chelmsford.',
     url: '/treatments/',
-    images: ['/images/og-preview.jpg'],
+    images: [
+      {
+        url: '/assets/og-preview.png',
+        width: 1200,
+        height: 630,
+        type: 'image/png',
+      },
+    ],
   },
 };
 

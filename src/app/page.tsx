@@ -25,7 +25,14 @@ export const metadata: Metadata = {
     description:
       'Meet Stacey-Marie Ellis in Chelmsford. Explore lip and facial fillers and arrange a personalised aesthetics consultation.',
     url: '/',
-    images: ['/images/og-preview.jpg'],
+    images: [
+      {
+        url: '/assets/og-preview.png',
+        width: 1200,
+        height: 630,
+        type: 'image/png',
+      },
+    ],
   },
 };
 

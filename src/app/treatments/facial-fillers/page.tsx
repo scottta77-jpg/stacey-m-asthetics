@@ -22,7 +22,14 @@ export const metadata: Metadata = {
     description:
       'Explore facial filler consultations with Stacey, including options for chin and jawline definition and smile lines.',
     url: '/treatments/facial-fillers/',
-    images: ['/images/og-preview.jpg'],
+    images: [
+      {
+        url: '/assets/og-preview.png',
+        width: 1200,
+        height: 630,
+        type: 'image/png',
+      },
+    ],
   },
 };
 

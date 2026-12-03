@@ -15,7 +15,14 @@ export const metadata: Metadata = {
     description:
       'Ask Stacey about appointments in Chelmsford, find out what happens at a consultation and message us to arrange your visit.',
     url: '/contact/',
-    images: ['/images/og-preview.jpg'],
+    images: [
+      {
+        url: '/assets/og-preview.png',
+        width: 1200,
+        height: 630,
+        type: 'image/png',
+      },
+    ],
   },
 };
 
